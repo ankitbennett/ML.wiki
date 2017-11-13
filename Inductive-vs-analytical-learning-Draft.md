@@ -20,7 +20,6 @@ by _Oliver Theobald _
 https://github.com/michaelimstepf/supervised-learning.git
 
 **Relevant Software**
-
 * Weka: https://www.cs.waikato.ac.nz/ml/weka/
 * Rattle GUI: https://cran.r-project.org/bin/windows/base/
 * KNIME: https://www.knime.com/downloads
@@ -30,6 +29,10 @@ https://github.com/michaelimstepf/supervised-learning.git
 * https://link.springer.com/article/10.1007/BF00849079
 
 **Video lectures:**
+https://www.youtube.com/watch?v=WYYe93__FpI
+https://www.youtube.com/watch?v=pqXASFHUfhs&t=130s
+https://www.youtube.com/watch?v=-RlLVQYhJt8
+https://youtu.be/EWmCkVfPnJ8
 
 ## References
 1. https://link.springer.com/article/10.1007/BF00849079
