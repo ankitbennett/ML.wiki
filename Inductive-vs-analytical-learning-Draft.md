@@ -1,39 +1,50 @@
 ## Abstract
 ## Introduction
 
-Inductive learning 
-Given:
+**Inductive learning**
+
+Inductive Learning is process of learning by example -- Where a system/machine tries to Introduce generalization by training data/observation.
+
+**Given:**
+
 Instance space X
 Hypothesis space H
 Training examples D of some target function f.
 D = {hx1, f(x1)i, . . . hxn, f(xn)i}
-Determine:
+
+**Determine:**
 A hypothesis from H consistent with training examples D. 
 
 **Analytic learning **
+Analytical learning stems from the idea that when not enough training examples are provided, it may be possible to “replace” the “missing” examples by prior knowledge and deductive reasoning.
 
 **Motivation for Analytic learning **
-Using prior knowledge and deductive reasoning to
-augment information given by trainings examples
-explanation-based learning
-Two variants: background-knowledge is or is not
-complete and correct
-Reach more accuracy with less examples
+* Using prior knowledge and deductive reasoning to
+* augment information given by trainings examples
+* explanation-based learning
+* Two variants: background-knowledge is or is not
+* complete and correct
+* Reach more accuracy with less examples
 
-Given:
+**Given:**
 Instance space X
 Hypothesis space H
 Training examples D of some target function f.
 D = {hx1, f(x1)i, . . . hxn, f(xn)i}
 Domain theory B for explaining training examples
-Determine:
+
+**Determine:**
+
 A hypothesis from H consistent with both the training
 examples D and domain theory B.
 We say
 B “explains” hx, f(x)i if x + B ⊢ f(x)
-B is “consistent with” h if B 6⊢ ￢h
+B is “consistent with” h if B ⊢ h
 
-Inductive and Analytical Learning
+**Inductive and Analytical Learning**
+
+***
+
 Inductive L. Analytical L.
 Goal h fits data h fits domain th.
 Justification statistical inference deductive inference
@@ -43,6 +54,10 @@ pitfalls scarce data, incorr. bias imperfect domain th.
 
 
 ## History/evolution of the approach with related work
+Science courses are traditionally taught deductively. The instructor first teaches students relevant theory and mathematical models, then moves on to textbook exercises, and eventually—maybe—gets to real-world applications. Often the only motivation students have to learn the material, beyond grades, is the vague promise that it will be important later in the curriculum or in their careers. Failure to connect course content to the real world has repeatedly been shown to contribute to students leaving the sciences (Seymour and Hewitt 1997; Kardash and Wallace 2001).
+
+A better way to motivate students is inductive teaching, in which the instructor begins by presenting students with a specific challenge, such as experimental data to interpret, a case study to analyze, or a complex real-world problem to solve. Students grappling with these challenges quickly recognize the need for facts, skills, and conceptual understanding, at which point the teacher provides instruction or helps students learn on their own. Bransford, Brown, and Cocking (2000) survey extensive neurological and psychological research that provides strong support for inductive teaching methods. The literature also demonstrates that inductive methods encourage students to adopt a deep approach to learning (Ramsden 2003; Norman and Schmidt 1992; Coles 1985) and that the challenges provided by inductive methods serve as precursors to intellectual development (Felder and Brent 2004).
+
 ## Algorithm with mathematical notations and diagram
 **KBANN**
 
@@ -116,4 +131,3 @@ by _Oliver Theobald _
 4. TangentProp paper: http://research.microsoft.com/~patrice/PS/tang_prop.ps
 6. EBNN pape: http://citeseer.nj.nec.com/mitchell92explanationbased.html
 7. citeseer:pazzani92utility, http://citeseer.nj.nec.com/pazzani92utility.html
-
