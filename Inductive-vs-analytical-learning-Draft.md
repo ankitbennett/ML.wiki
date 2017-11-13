@@ -1,4 +1,6 @@
 ## Abstract
+The classic machine learning procedure follows the scientific paradigm of induction and deduction. In the inductive step we learn the model from raw data (so called training set), and in the deductive step the model is applied to predict the behavior of new data. (Now ''prediction'' is used in vague sense, because the model itself - e.g. Bayesian network - can consist two kinds of propositions: hypothesis and evidence. We can predict the evidence (state of affairs), when the hypotheses is given, or search the most probable explanation, when some evidence is observed. Also the diagnosis of possible causes is probabilistic, i.e. ''prediction'', but both of these tasks are deductive use of the model.) 
+
 ## Introduction
 
 **Inductive learning**
@@ -67,6 +69,12 @@ Science courses are traditionally taught deductively. The instructor first teach
 A better way to motivate students is inductive teaching, in which the instructor begins by presenting students with a specific challenge, such as experimental data to interpret, a case study to analyze, or a complex real-world problem to solve. Students grappling with these challenges quickly recognize the need for facts, skills, and conceptual understanding, at which point the teacher provides instruction or helps students learn on their own. Bransford, Brown, and Cocking (2000) survey extensive neurological and psychological research that provides strong support for inductive teaching methods. The literature also demonstrates that inductive methods encourage students to adopt a deep approach to learning (Ramsden 2003; Norman and Schmidt 1992; Coles 1985) and that the challenges provided by inductive methods serve as precursors to intellectual development (Felder and Brent 2004).
 
 ## Algorithm with mathematical notations and diagram
+
+
+
+
+
+
 **KBANN**
 
 The Knowledge-Based Artificial Neural Network (KBANN) algorithm uses prior knowledge to derive hypothesis from which to begin search.It first constructs a ANN that classifies every instance as the domain theory would.
