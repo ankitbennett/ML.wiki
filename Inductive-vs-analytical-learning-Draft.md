@@ -2,6 +2,36 @@
 ## Introduction
 ## History/evolution of the approach with related work
 ## Algorithm with mathematical notations and diagram
+**KBANN**
+
+The Knowledge-Based Artificial Neural Network (KBANN) algorithm uses prior knowledge to derive hypothesis from which to begin search.It first constructs a ANN that classifies every instance as the domain theory would.
+
+**KBANN Algorithm**
+
+_KBANN(domainTheory, trainingExamples)_
+_DomainTheory: set of propositional non-recursive Horn clauses _
+
+1. for each instance attribute create a network input.
+2. for each Horn clause in DomainTheory, create a network unit 
+3. Connect inputs to attributes tested by antecedents.
+4. Each non-negated antecedent gets a weight W. 
+5. Each negated antecedent gets a weight -W 
+6. Threshold weight is -(n - .5), where n is the number of non-negated antecedents. 
+7. Make all other connections between layers, giving these very low weights. 
+8. Apply Backpropagation using training Examples
+
+**KBANN Example**
+Cup ← Stable, Liftable, OpenVessel
+
+Stable ← BottomIsFlat
+
+Liftable ← Graspable, Light
+
+Graspable ← HasHandle
+
+OpenVessel ← HasConcavity, ConcavityPointsUp 
+
+
 ## Example problem with the solution
 ## Applications
 ## Discussion
