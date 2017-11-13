@@ -17,22 +17,24 @@ by _William Sullivan_
 by _Oliver Theobald _
 
 **Code:**
-https://github.com/michaelimstepf/supervised-learning.git
+
+* https://github.com/michaelimstepf/supervised-learning.git
 
 **Relevant Software**
 * Weka: https://www.cs.waikato.ac.nz/ml/weka/
 * Rattle GUI: https://cran.r-project.org/bin/windows/base/
 * KNIME: https://www.knime.com/downloads
 * Wolfram Alpha : https://www.wolframalpha.com/
+
 **Tutorials:**
 * https://pdfs.semanticscholar.org/61d0/e02d025635d7befc9fff9e9ee362289e0461.pdf
 * https://link.springer.com/article/10.1007/BF00849079
 
 **Video lectures:**
-https://www.youtube.com/watch?v=WYYe93__FpI
-https://www.youtube.com/watch?v=pqXASFHUfhs&t=130s
-https://www.youtube.com/watch?v=-RlLVQYhJt8
-https://youtu.be/EWmCkVfPnJ8
+* https://www.youtube.com/watch?v=WYYe93__FpI
+* https://www.youtube.com/watch?v=pqXASFHUfhs&t=130s
+* https://www.youtube.com/watch?v=-RlLVQYhJt8
+* https://youtu.be/EWmCkVfPnJ8
 
 ## References
 1. https://link.springer.com/article/10.1007/BF00849079
