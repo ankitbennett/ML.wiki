@@ -1,5 +1,47 @@
 ## Abstract
 ## Introduction
+
+Inductive learning 
+Given:
+Instance space X
+Hypothesis space H
+Training examples D of some target function f.
+D = {hx1, f(x1)i, . . . hxn, f(xn)i}
+Determine:
+A hypothesis from H consistent with training examples D. 
+
+**Analytic learning **
+
+**Motivation for Analytic learning **
+Using prior knowledge and deductive reasoning to
+augment information given by trainings examples
+explanation-based learning
+Two variants: background-knowledge is or is not
+complete and correct
+Reach more accuracy with less examples
+
+Given:
+Instance space X
+Hypothesis space H
+Training examples D of some target function f.
+D = {hx1, f(x1)i, . . . hxn, f(xn)i}
+Domain theory B for explaining training examples
+Determine:
+A hypothesis from H consistent with both the training
+examples D and domain theory B.
+We say
+B “explains” hx, f(x)i if x + B ⊢ f(x)
+B is “consistent with” h if B 6⊢ ￢h
+
+Inductive and Analytical Learning
+Inductive L. Analytical L.
+Goal h fits data h fits domain th.
+Justification statistical inference deductive inference
+Advantages Little prior knowledge learns from scarce data
+pitfalls scarce data, incorr. bias imperfect domain th.
+
+
+
 ## History/evolution of the approach with related work
 ## Algorithm with mathematical notations and diagram
 **KBANN**
