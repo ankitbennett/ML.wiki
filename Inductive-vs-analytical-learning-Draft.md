@@ -45,6 +45,14 @@ B is “consistent with” h if B ⊢ h
 
 ***
 
+Motivation
+	Inductive Learning 	Analytical Learning
+Goal 	Hypothesis fits data 	Hypothesis fits domain theory
+Justification 	Statistical inference 	Deductive Inference
+Advantages 	Requires little prior knowledge 	Learns from scarce data
+Pitfalls 	Scarce data, incorrect bias 	Imperfect domain theory 
+
+
 Inductive L. Analytical L.
 Goal h fits data h fits domain th.
 Justification statistical inference deductive inference
