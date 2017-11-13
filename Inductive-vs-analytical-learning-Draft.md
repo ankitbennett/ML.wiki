@@ -6,7 +6,13 @@
 * **Applications**
 * **Discussion**
 * **Landmark research papers in the topic**
-* **Resources such as book, code, relevant softwares, libraries, other tutorials, links to video lectures etc**
+## * **Resources 
+    **Books:**
+    **Code:**
+    **Relevant Software:**
+    **libraries:**
+    **Tutorials:**
+    **Video lectures:**
 * **References**
 1. https://link.springer.com/article/10.1007/BF00849079
 2. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.64.3240&rep=rep1&type=pdf
