@@ -90,9 +90,26 @@ OpenVessel ← HasConcavity, ConcavityPointsUp
 
 
 ## Example problem with the solution
+
 ## Applications
 ## Discussion
 ## Landmark research papers in the topic
+* A theory and methodology of inductive learning
+http://www.sciencedirect.com/science/article/pii/0004370283900164
+
+* Inductive learning algorithms and representations for text categorization
+https://dl.acm.org/citation.cfm?id=288651
+
+* Class-dependent discretization for inductive learning from continuous and mixed-mode data
+http://ieeexplore.ieee.org/abstract/document/391407/
+
+* Machine learning in automated text categorization
+https://dl.acm.org/citation.cfm?id=505283
+
+* Collaborative Learning: Cognitive and Computational Approaches. Advances in Learning and Instruction Series.
+https://eric.ed.gov/?id=ED437928
+
+
 ## Resources 
 **Books**
 * Machine Learning: Fundamental Algorithms for Supervised and Unsupervised Learning With Real-World Applications by _Joshua Chapmann_
