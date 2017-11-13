@@ -7,12 +7,30 @@
 ## Discussion
 ## Landmark research papers in the topic
 ## Resources 
-    **Books:**
-    **Code:**
-    **Relevant Software:**
-    **libraries:**
-    **Tutorials:**
-    **Video lectures:**
+**Books**
+* Machine Learning: Fundamental Algorithms for Supervised and Unsupervised Learning With Real-World Applications by _Joshua Chapmann_
+* Machine Learning: An Introduction To Supervised & Unsupervised Learning Algorithms
+by _Michael Colins_
+* Markov Models Supervised and Unsupervised Machine Learning: Mastering Data Science & Python
+by _William Sullivan_
+* Machine Learning for Absolute Beginners: A Plain English Introduction Paperback
+by _Oliver Theobald _
+
+**Code:**
+https://github.com/michaelimstepf/supervised-learning.git
+
+**Relevant Software**
+
+* Weka: https://www.cs.waikato.ac.nz/ml/weka/
+* Rattle GUI: https://cran.r-project.org/bin/windows/base/
+* KNIME: https://www.knime.com/downloads
+* Wolfram Alpha : https://www.wolframalpha.com/
+**Tutorials:**
+* https://pdfs.semanticscholar.org/61d0/e02d025635d7befc9fff9e9ee362289e0461.pdf
+* https://link.springer.com/article/10.1007/BF00849079
+
+**Video lectures:**
+
 ## References
 1. https://link.springer.com/article/10.1007/BF00849079
 2. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.64.3240&rep=rep1&type=pdf
