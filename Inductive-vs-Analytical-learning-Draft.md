@@ -18,13 +18,13 @@ D = {hx1, f(x1)i, . . . hxn, f(xn)i}
 _**Determine:**_
 A hypothesis from H consistent with training examples D. 
 
-**Analytic learning **
+**Analytic learning**
 
 Analytical learning stems from the idea that when not enough training examples are provided, it may be possible to “replace” the “missing” examples by prior knowledge and deductive reasoning.
 
-**Motivation for Analytic learning **
+**Motivation for Analytic learning**
 * Using prior knowledge and deductive reasoning to
-* augment information given by trainings examples
+* augment information given by training examples
 * explanation-based learning
 * Two variants: background-knowledge is or is not
 * complete and correct
@@ -46,17 +46,19 @@ B is “consistent with” h if B ⊢ h
 
 **Inductive and Analytical Learning**
 
-_Inductive Learning _	
-Goal 	        Hypothesis fits data 	
-Justification 	Statistical inference 	
-Advantages 	Requires little prior knowledge 	
-Pitfalls 	Scarce data, incorrect bias 	
+_Inductive Learning_	
+
+* Goal: 	        Hypothesis fits data
+* Justification: 	Statistical inference 	
+* Advantages: 	Requires little prior knowledge
+* Pitfalls: 	Scarce data, incorrect bias
 
 _Analytical Learning_
-Goal 	        Hypothesis fits domain theory
-Justification 	Deductive Inference
-Advantages 	Learns from scarce data
-Pitfalls 	Imperfect domain theory 
+
+* Goal: 	        Hypothesis fits domain theory
+* Justification: 	Deductive Inference
+* Advantages: 	Learns from scarce data
+* Pitfalls: 	Imperfect domain theory 
 
 ## History/evolution of the approach with related work
 
@@ -79,25 +81,31 @@ selected attribute would be removed and the data used was only the data that exi
 6. The process stopped when there were no more attribute to be considered or  the  data  in  the  set  had  the  same  conclusion,  for example, all data had the „Result‟ = yes.
 
 
+**Prolog-EBG**
 
-
-Prolog-EBG
 Prolog-EBG(TargetConcept,Examples,DomainTheory)
+
 LearnedRules ← {}
+
 Pos ← the positive examples from Examples
+
 for each PositiveExample in Pos that is not covered by
+
 LearnedRules, do
-1. Explain:
+
+_1. Explain:_
 Explanation ← an explanation (proof) in terms of
 DomainTheory that PositiveExample satisfies
 TargetConcept
-2. Analyze:
+
+_2. Analyze:_
 SufficientConditions ← the most general set of
 features of PositiveExample that satisfy
 TargetConcept according to Explanation.
 (for each PositiveExample in Pos that is not covered by
 LearnedRules, do)
-3. Refine:
+
+_3. Refine:_
 LearnedRules ← LearnedRules + NewHornClause,
 where NewHornClause is of the form
 TargetConcept ← SufficientConditions
@@ -127,18 +135,30 @@ A hypothesis from H consistent with training examples
 and domain theory.
 
 ## Applications
-Credit risk assessment 
-X: Property of customer and proposed purchase
-F(X) Approve purchase or Not
-Diseases diagnostic 
-X: property of patients (Symptoms, Lab test)
-F(X) Disease (may be recommend therapy)
-Face reorganization
-X: Bitmap Picture of person
-F(X) Name of person.
-Automatic steering
-X: Bitmap of road surface picture in front of car
-F(X)Degrees to turn the vehicle 
+
+**_Credit risk assessment_**
+
+**X:** Property of customer and proposed purchase
+
+**F(X):** Approve purchase or Not
+
+**_Diseases diagnostic_**
+
+**X:** property of patients (Symptoms, Lab test)
+
+**F(X):** Disease (may be recommend therapy)
+
+**_Face reorganization_**
+
+**X:** Bitmap Picture of person
+
+**F(X):** Name of person.
+
+**_Automatic steering_**
+
+**X:** Bitmap of road surface picture in front of car
+
+**F(X):** Degrees to turn the vehicle 
 
 ## Discussion
 ## Landmark research papers in the topic
@@ -160,6 +180,10 @@ https://eric.ed.gov/?id=ED437928
 
 ## Resources 
 **Books**
+
+*Machine Learning
+by _Tom M. Mitchell_
+
 * Machine Learning: Fundamental Algorithms for Supervised and Unsupervised Learning With Real-World Applications by _Joshua Chapmann_
 * Machine Learning: An Introduction To Supervised & Unsupervised Learning Algorithms
 by _Michael Colins_
@@ -188,11 +212,11 @@ by _Oliver Theobald _
 * https://www.youtube.com/watch?v=-RlLVQYhJt8
 * https://youtu.be/EWmCkVfPnJ8
 
-## References
+## References 
 1. https://link.springer.com/article/10.1007/BF00849079
 2. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.64.3240&rep=rep1&type=pdf
 3. https://www.d.umn.edu/~rmaclin/cs5751/notes/Chapter12-6PerPage.pdf
 4. KBANN paper, http://citeseer.nj.nec.com/towell94knowledgebased.html
-4. TangentProp paper: http://research.microsoft.com/~patrice/PS/tang_prop.ps
+5. TangentProp paper: http://research.microsoft.com/~patrice/PS/tang_prop.ps
 6. EBNN pape: http://citeseer.nj.nec.com/mitchell92explanationbased.html
 7. citeseer:pazzani92utility, http://citeseer.nj.nec.com/pazzani92utility.html
