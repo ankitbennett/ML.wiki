@@ -174,6 +174,21 @@ and domain theory.
 **F(X):** Degrees to turn the vehicle 
 
 ## Discussion
+
+Both inductive and analytical learning mechanisms will be needed to cover the range
+of learning exhibited by humans and other intelligent systems. Analytical mechanisms
+are required in order to scale up to learning complex concepts, and to handle situations
+in which available training data is limited. Inductive mechanisms are required in order
+to learn in situations where prior knowledge is incomplete or incorrect.
+Explanation-based neural network (EBNN) learning provides a robust combination of
+inductive and analytical learning. Experimental results demonstrate that EBNN can
+learn to control a mobile robot, from noisy data including vision, sonar, and laser range
+sensors, and based on approximate knowledge that was previously learned by the robot
+itself. Given strong prior knowledge, EBNN learns from considerably less data than
+pure induction (exemplified by the neural network Backpropagation algorithm). As
+the accuracy of this prior knowledge decreases, EBNN’s ability to generalize degrades
+gracefully until it reaches the same level of performance as pure induction.
+
 ## Landmark research papers in the topic
 * A theory and methodology of inductive learning
 http://www.sciencedirect.com/science/article/pii/0004370283900164
