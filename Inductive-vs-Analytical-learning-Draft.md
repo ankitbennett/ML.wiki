@@ -113,24 +113,37 @@ Return LearnedRules
 
 
 ## Example problem with the solution
-SafeToStack(x,y) Learning Problem
-Given:
-Instances: pairs of physical objects
-Hypotheses: Sets of Horn clause rules, e.g.,
+
+**SafeToStack(x,y) Learning Problem**
+
+_**Given:**_
+_Instances:_ pairs of physical objects
+
+_Hypotheses_: Sets of Horn clause rules, e.g.,
+
 SafeT oStack(x, y) ← V olume(x, vx) ∧ Type(y,Box)
-Training Examples: typical example is
+
+_Training Examples:_ typical example is
+
 SafeT oStack(Obj1 ,Obj2 )
+
 On(Obj1 ,Obj2 ) Owner(Obj1 , Fred)
+
 Type(Obj1 ,Box) Owner(Obj2 ,Louise)
+
 Type(Obj2 ,Endtable) Density(Obj1 , 0.3)
+
 Color(Obj1 ,Red) Material(Obj1 ,Cardbd)
-. . .
-Domain Theory:
+
+_Domain Theory:_
+
 SafeT oStack(x, y) ← ￢Fragile(y)
+
 SafeT oStack(x, y) ← Lighter(x, y)
+
 Lighter(x, y) ← Wt(x,wx) ∧Wt(y,wy) ∧ Less(wx,wy)
 
-Determine:
+_Determine:_
 A hypothesis from H consistent with training examples
 and domain theory.
 
@@ -181,9 +194,7 @@ https://eric.ed.gov/?id=ED437928
 ## Resources 
 **Books**
 
-*Machine Learning
-by _Tom M. Mitchell_
-
+* Machine Learning by _Tom M. Mitchell_
 * Machine Learning: Fundamental Algorithms for Supervised and Unsupervised Learning With Real-World Applications by _Joshua Chapmann_
 * Machine Learning: An Introduction To Supervised & Unsupervised Learning Algorithms
 by _Michael Colins_
