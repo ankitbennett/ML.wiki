@@ -168,6 +168,8 @@ _Determine:_
 A hypothesis from H consistent with training examples
 and domain theory.
 
+![](https://ibb.co/bNQ9L6)
+
 ## Applications
 
 **_Credit risk assessment_**
