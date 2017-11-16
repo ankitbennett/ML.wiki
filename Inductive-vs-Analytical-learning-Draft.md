@@ -68,16 +68,21 @@ A better way to motivate students is inductive teaching, in which the instructor
 
 ## Algorithm with mathematical notations and diagram
 
-ID3 Algorithm
-Ross  Quinlan  created  Iterative Dichotomiser 3 algorithm  in 1986.  It  is  also  known  as  ID3  algorithm.  It  is  among  the algorithms earlier stated. ID3 is based on Hunt‟s algorithm. It is  a  simple  decision  tree  learning  algorithm.  In  the  iterative inductive  approach  ID3  is  used  to  classify objects[8] The whole   idea  in   the   buildup   of   the   ID3   algorithm   is accomplished  through  the  top  down  search  of  particular  sets to  examine  every  attribute  at  each  node  in  the  tree [12][13]. Here,  a  metric,  Information  gain,  comes  into  play  for  the purpose  of  attribute  selection.  Attribute  selection  is  the  main part  of  classification  of  given  sets.  Information  gain  enables for  the  measure of  the  relevance  of  the  questions  asked.  This allows  for  the  minimization  of  the  questions  needed  for  the classification of a learning set. The choice that ID3 makes on the   splitting   attribute   depends   on   the   information   gain measure. Claude Shannon came up with the idea of measuring information gain by entropy in 1948 [8][13].ID3 has a preference for the trees generated. Once generated,the tree should be shorter and near the top of the tree is where attributes  with  lower  entropies  should  be [2]. In building the tree models, ID3 accepts categorical attribute. This is the only process  where  ID3  accepts  them.  ID3  algorithm implement decision  tree  serially.  However  in  the  existence  of  noise  ID3 does  not  give  accurate  results.  For  this  reason,  ID3  has  to perform  a  thorough  processing  of  data  before  its  use  in  tree model  building.  These  decision  trees  are  mostly  used  for  the decision  making  purpose [8][14].The  figure  below  shows  the basic implementation technique of ID3 algorithm as presented 
-1 For   each uncategorized   attribute,  its   entropy   would   be calculated    with   respect   to   the   categorized    attribute,   or conclusion.
+_ID3 Algorithm_
+Ross  Quinlan  created  Iterative Dichotomiser 3 algorithm  in 1986.  It  is  also  known  as  ID3  algorithm.  It  is  among  the algorithms earlier stated. ID3 is based on Hunt‟s algorithm. It is  a  simple  decision  tree  learning  algorithm.  In  the  iterative inductive  approach  ID3  is  used  to  classify objects[8] The whole   idea  in   the   buildup   of   the   ID3   algorithm   is accomplished  through  the  top  down  search  of  particular  sets to  examine  every  attribute  at  each  node  in  the  tree [12][13]. Here,  a  metric,  Information  gain,  comes  into  play  for  the purpose  of  attribute  selection.  Attribute  selection is  the  main part  of  classification  of  given  sets.  Information  gain  enables for  the  measure of  the  relevance  of  the  questions  asked.  This allows  for  the  minimization  of  the  questions  needed  for  the classification of a learning set. The choice that ID3 makes on the   splitting   attribute   depends   on   the   information   gain measure. Claude Shannon came up with the idea of measuring information gain by entropy in 1948 [8][13].ID3 has a preference for the trees generated. Once generated,the tree should be shorter and near the top of the tree is where attributes  with  lower  entropies  should  be [2]. In building the tree models, ID3 accepts categorical attribute. This is the only process  where  ID3  accepts  them.  ID3  algorithm implement decision  tree  serially.  However  in  the  existence  of  noise  ID3 does  not  give  accurate  results.  For  this  reason,  ID3  has  to perform  a  thorough  processing  of  data  before  its  use  in  tree model  building.  These  decision  trees  are  mostly  used  for  the decision  making  purpose [8][14].
+
+_ID3 algorithm as presented _
+
+1. For   each uncategorized   attribute,  its   entropy   would   be calculated    with   respect   to   the   categorized    attribute,   or conclusion.
+
 2. The attribute with lowest entropy would be selected. 
-3. The   data   would   be   divided   into   sets   according   to   the attribute‟s  value.  For  example,  if  the  attribute  „Size‟  was 
-chosen,  and  the  values  for  „Size‟  were  „big‟,  „medium‟  and „small, therefore three sets would be created, divided by these values. 
-4.  A  tree   with  branches  that  represent  the  sets   would  be constructed.  For  the  above  example,three  branches  would  be created where first branch would be „big‟, second branch would 
-be „medium‟ and third branch would be „small‟. 
-5.  Step  1  would  be  repeated  for  each  branch,  but  the  already 
-selected attribute would be removed and the data used was only the data that exists in the sets.
+
+3. The   data   would   be   divided   into   sets   according   to   the attribute‟s  value.  For  example,  if  the  attribute  „Size‟  was chosen,  and  the  values  for  „Size‟  were  „big‟,  „medium‟  and „small, therefore three sets would be created, divided by these values. 
+
+4. A  tree   with  branches  that  represent  the  sets   would  be constructed.  For  the  above  example,three  branches  would  be created where first branch would be „big‟, second branch would be „medium‟ and third branch would be „small‟. 
+
+5. Step  1  would  be  repeated  for  each  branch,  but  the  already selected attribute would be removed and the data used was only the data that exists in the sets.
+
 6. The process stopped when there were no more attribute to be considered or  the  data  in  the  set  had  the  same  conclusion,  for example, all data had the „Result‟ = yes.
 
 
@@ -98,13 +103,13 @@ selected attribute would be removed and the data used was only the data that exi
 
 Prolog-EBG (TargetConcept, Examples,DomainTheory)
 
-LearnedRules ← {}
+**LearnedRules** ← {}
 
-Pos ← the positive examples from Examples
+**Pos**← the positive examples from **Training Examples**
 
-for each PositiveExample in Pos that is not covered by
+for each **PositiveExample** in **Pos** that is not covered by
 
-LearnedRules, do
+**LearnedRules, do**
 
 _1. Explain:_
 Explanation ← an explanation (proof) in terms of
@@ -122,7 +127,8 @@ _3. Refine:_
 LearnedRules ← LearnedRules + NewHornClause,
 where NewHornClause is of the form
 TargetConcept ← SufficientConditions
-Return LearnedRules
+
+**Return Learned Rules**
 
 
 ## Example problem with the solution
