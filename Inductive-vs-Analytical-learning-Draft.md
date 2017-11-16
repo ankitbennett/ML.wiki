@@ -169,6 +169,7 @@ A hypothesis from H consistent with training examples
 and domain theory.
 
 ![](https://image.ibb.co/hgpuL6/Example.png)
+![](https://image.ibb.co/emGDDR/Ex2.png)
 
 ## Applications
 
