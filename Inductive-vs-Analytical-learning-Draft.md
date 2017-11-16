@@ -1,3 +1,5 @@
+
+
 ## Abstract
 
 The machine learning procedure follows the scientific paradigm of induction and deduction. In the inductive step we learn the model from raw data (so-called training set), and in the deductive step the model is used to predict the behavior of new data. (Now "prediction" is vaguely used because the model itself - eg the Bayesian network - can consist of two kinds of statements: hypothesis and evidence.We can predict the evidence (facts) if the hypotheses are given or the most probable explanation even if the diagnosis of possible causes is probabilistic, ie '' prediction '', but both of these tasks are deductive use of the model.
