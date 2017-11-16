@@ -168,7 +168,7 @@ _Determine:_
 A hypothesis from H consistent with training examples
 and domain theory.
 
-![](https://ibb.co/bNQ9L6)
+![](https://image.ibb.co/hgpuL6/Example.png)
 
 ## Applications
 
