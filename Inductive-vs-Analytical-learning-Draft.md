@@ -11,6 +11,7 @@ The machine learning procedure follows the scientific paradigm of induction and 
 Inductive Learning is process of learning by example -- Where a system/machine tries to Introduce generalization by training data/observation.
 
 _**Given:**_ 
+
 Instance space X
 
 Hypothesis space H
