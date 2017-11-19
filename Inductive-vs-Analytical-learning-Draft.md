@@ -277,4 +277,4 @@ by _Oliver Theobald_
 4. KBANN paper, http://citeseer.nj.nec.com/towell94knowledgebased.html
 5. TangentProp paper: http://research.microsoft.com/~patrice/PS/tang_prop.ps
 6. EBNN pape: http://citeseer.nj.nec.com/mitchell92explanationbased.html
-7. citeseer:pazzani92utility, http://citeseer.nj.nec.com/pazzani92utility.html
+7. http://citeseer.nj.nec.com/pazzani92utility.html
