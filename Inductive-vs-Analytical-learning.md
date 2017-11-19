@@ -86,13 +86,13 @@ _ID3 algorithm as presented_
 
 2. The attribute with lowest entropy would be selected. 
 
-3. The   data   would   be   divided   into   sets   according   to   the attribute‟s  value.  For  example,  if  the  attribute  „Size‟  was chosen,  and  the  values  for  „Size‟  were  „big‟,  „medium‟  and „small, therefore three sets would be created, divided by these values. 
+3. The   data   would   be   divided   into   sets   according   to   the attribute's  value.  For  example,  if  the  attribute  "Size"  was chosen,  and  the  values  for  "Size‟  were  "big‟,  "medium‟  and "small", therefore three sets would be created, divided by these values. 
 
-4. A  tree   with  branches  that  represent  the  sets   would  be constructed.  For  the  above  example,three  branches  would  be created where first branch would be „big‟, second branch would be „medium‟ and third branch would be „small‟. 
+4. A  tree   with  branches  that  represent  the  sets   would  be constructed.  For  the  above  example,three  branches  would  be created where first branch would be "big‟, second branch would be "medium‟ and third branch would be "small‟. 
 
 5. Step  1  would  be  repeated  for  each  branch,  but  the  already selected attribute would be removed and the data used was only the data that exists in the sets.
 
-6. The process stopped when there were no more attribute to be considered or  the  data  in  the  set  had  the  same  conclusion,  for example, all data had the „Result‟ = yes.
+6. The process stopped when there were no more attribute to be considered or  the  data  in  the  set  had  the  same  conclusion, for example, all data had the "Result‟ = yes.
 
 
 **Prolog-EBG**
